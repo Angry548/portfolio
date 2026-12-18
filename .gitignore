@@ -1,0 +1,15 @@
+node_modules/
+.npm-cache/
+.preview/
+/public/images/profile.png
+dist/
+coverage/
+.env
+.env.*
+.vite/
+*.tmp
+*.log
+*.pdf
+*.docx
+!/src/public-cv/cv-es.pdf
+!/src/public-cv/cv-en.pdf
